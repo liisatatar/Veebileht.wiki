@@ -6,6 +6,9 @@ Veebileht on projekt, mis on tehtud sissejuhatus erialasse kodutöö raames. Alg
 * Katre Tiku
 * Kristjan Sims
 
+# **Tööjaotus**
+Otseselt tööülesandeid ära ei jagatud. Arutasime, mida oleks teha vaja ning kõik võtsid ja tegid sealt järjest ülesandeid. Kui keegi oma ülesandega hätta jäi, siis aitas teine tiimiliige välja. Tiimis oli väga mõnus õhkkond.
+
 # **Kasutatud materjal & teegid**
 * Stackoverflow
 * W3schools
@@ -13,3 +16,4 @@ Veebileht on projekt, mis on tehtud sissejuhatus erialasse kodutöö raames. Alg
 # **Raskusi on valmistanud**
 * Collapsible "button"´ite õigesti tööle panemine.
 * JavaScripti nullist õppimine.
+
